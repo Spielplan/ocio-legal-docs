@@ -2,9 +2,9 @@
 
 **Effective date:** [TBD on publication]
 **Last updated:** 2026-04-25
-**Issued by:** Saurabh Malpani, independent developer (the "**Operator**", "**Ocio**", "**we**", "**us**", "**our**")
-**Mailing address:** [TBD: Q1]
-**Email:** [TBD: Q2]
+**Issued by:** Apsara Software GmbH (the "**Operator**", "**Ocio**", "**we**", "**us**", "**our**")
+**Mailing address:** Hohlstrasse 210, 8004 Zürich, Switzerland
+**Email:** contact@ocioapp.ai
 **Phone:** +41 78 704 2572
 
 > These Terms govern access to and use of the **Ocio Platform**. They form a binding agreement between you and the Operator. They do **not** govern your relationship with any business that uses the Ocio Platform to offer services to you — that relationship is governed separately by the business's own terms.
@@ -283,7 +283,7 @@ You may not, and will not permit any third party to, post, transmit, link to, or
 
 16.2 **Reporting.** Users can report suspected CSAM or child endangerment in-App or by contacting the Operator at the address in § 26. The Operator will, upon actual knowledge, remove the content, terminate the responsible account, preserve evidence, and report to competent authorities — including, in Switzerland, **clickandstop.ch** (Kinderschutz Schweiz / Guido Fluri Stiftung) and, where applicable, the National Center for Missing and Exploited Children (NCMEC).
 
-16.3 **Child Safety Point of Contact.** Saurabh Malpani, +41 78 704 2572, [TBD: Q2] (English / German).
+16.3 **Child Safety Point of Contact.** Apsara Software GmbH, +41 78 704 2572, contact@ocioapp.ai (English / German).
 
 ## 17. Moderation and User Safety
 
@@ -381,9 +381,9 @@ You may not, and will not permit any third party to, post, transmit, link to, or
 
 ## 26. Contact
 
-**Saurabh Malpani**, independent developer
-Mailing address: [TBD: Q1]
-Email: [TBD: Q2]
+**Apsara Software GmbH**
+Mailing address: Hohlstrasse 210, 8004 Zürich, Switzerland
+Email: contact@ocioapp.ai
 Phone: +41 78 704 2572
 
 ---

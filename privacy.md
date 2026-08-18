@@ -9,9 +9,9 @@
 
 The controller of personal data processed via the Ocio Platform is:
 
-**Saurabh Malpani**, independent developer
-Mailing address: [TBD: Q1]
-Email: [TBD: Q2]
+**Apsara Software GmbH**
+Mailing address: Hohlstrasse 210, 8004 Zürich, Switzerland
+Email: contact@ocioapp.ai
 Phone: +41 78 704 2572
 
 (the "**Operator**", "**we**", "**us**", "**our**").
@@ -234,9 +234,9 @@ We may amend this Privacy Policy as our processing changes or as the law evolves
 
 To exercise your rights or ask any question about this policy:
 
-**Saurabh Malpani**, independent developer
-Mailing address: [TBD: Q1]
-Email: [TBD: Q2]
+**Apsara Software GmbH**
+Mailing address: Hohlstrasse 210, 8004 Zürich, Switzerland
+Email: contact@ocioapp.ai
 Phone: +41 78 704 2572
 
 ---

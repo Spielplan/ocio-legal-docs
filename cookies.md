@@ -7,7 +7,7 @@
 
 ## 1. Who this policy applies to
 
-This policy is issued by **Saurabh Malpani**, independent developer, the Operator of the Ocio Platform — see § 6 for contact details. It applies to the **platform-side** cookies and device storage set by the Apps. Tenant businesses (e.g. *Pingponglounge o. Hinnen*) may set additional cookies via their own websites, point-of-sale systems, or marketing channels — those are outside the scope of this policy and are governed by the Tenant's own privacy and cookie notices.
+This policy is issued by **Apsara Software GmbH**, the Operator of the Ocio Platform — see § 6 for contact details. It applies to the **platform-side** cookies and device storage set by the Apps. Tenant businesses (e.g. *Pingponglounge o. Hinnen*) may set additional cookies via their own websites, point-of-sale systems, or marketing channels — those are outside the scope of this policy and are governed by the Tenant's own privacy and cookie notices.
 
 ## 2. What cookies and similar technologies are
 
@@ -79,7 +79,7 @@ We may update this policy as the Ocio Platform evolves or the law changes. Mater
 
 ## 7. Contact
 
-**Saurabh Malpani**, independent developer
-Mailing address: [TBD: Q1]
-Email: [TBD: Q2]
+**Apsara Software GmbH**
+Mailing address: Hohlstrasse 210, 8004 Zürich, Switzerland
+Email: contact@ocioapp.ai
 Phone: +41 78 704 2572
