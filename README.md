@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> **This repository is retired (2026-08-31).** The canonical legal documents
+> now live in the private `ocio-website` repository (`public/legal/`) and are
+> published at `https://ocioapp.ai/legal/*.md`. Do not edit anything here —
+> changes will not reach any surface. The files below remain temporarily so
+> deployed consumers keep working until they repoint
+> (Spielplan/ocio-landing-page#168); once that lands, this repo will be made
+> private and archived.
+
 # Ocio Legal Documents
 
 Public legal documents for the Ocio Platform, served as raw markdown to all Ocio surfaces.
